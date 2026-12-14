@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Node 20.19+" src="https://img.shields.io/badge/node-%3E%3D20.19-16351f?style=flat-square" />
+  <img alt="Node 22.13+" src="https://img.shields.io/badge/node-%3E%3D22.13-16351f?style=flat-square" />
   <img alt="TypeScript" src="https://img.shields.io/badge/typescript-first-0f172a?style=flat-square" />
   <img alt="Runtime" src="https://img.shields.io/badge/runtime-hono%20%2B%20sqlite-10243f?style=flat-square" />
   <img alt="Client" src="https://img.shields.io/badge/client-preact-2a163c?style=flat-square" />

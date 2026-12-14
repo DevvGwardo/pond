@@ -877,7 +877,7 @@ function createRuntimeFromDefinition(
         if (denied) return denied
         return wrap(`mutation:${name}`, async () => {
           const ctx = await buildContext(c.req.raw.headers.get("cookie"))
-          const body = await c.req.json()
+          const body = (await c.req.json()) as { args?: unknown[] }
           const args = body.args ?? []
           const result = await handler(ctx, ...args)
           return c.json(result)

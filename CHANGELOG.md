@@ -5,6 +5,11 @@ Versioning: [Semver](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- **Node floor raised to 22.13.** `engines` is now `node >=22.13.0` (Node 20 has been end-of-life since 2026-04-30). README badge, CONTRIBUTING and the CI matrix (now 22 and 24) follow it.
+- `hono` 4 → 5 (ESM-only, needs Node 22.12) and `cross-spawn` 7 → 8 (named exports, needs Node 22.13). `@types/cross-spawn` is gone because cross-spawn now ships its own types. Supersedes the Dependabot PRs #49 and #50.
+
 ## [0.5.3] - 2026-08-09
 
 ### Security (host)
