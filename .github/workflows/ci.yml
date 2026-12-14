@@ -17,7 +17,9 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        node: [20, 22, 24]
+        # 22 is the engines floor (cross-spawn 8 needs 22.13, hono 5 needs
+        # 22.12); 24 is the current LTS.
+        node: [22, 24]
         # Exercise Windows on the current LTS so the client CLI (new / dev /
         # deploy / login / dashboard / --generate) stays green for Windows
         # users. Host-side cgroup/sandbox code is Linux-only and no-ops here.

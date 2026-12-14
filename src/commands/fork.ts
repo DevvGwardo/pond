@@ -1,7 +1,7 @@
 import { defineCommand } from "citty"
 import * as fs from "node:fs"
 import * as path from "node:path"
-import spawn from "cross-spawn"
+import { spawnSync } from "cross-spawn"
 import { randomBytes } from "node:crypto"
 import { findPackageJsonLifecycleScripts } from "../host/package-json-validation.js"
 
@@ -220,7 +220,7 @@ export const forkCommand = defineCommand({
     if (args.git) {
       // argv form (no shell) so the deploy id in the commit message is never
       // shell-interpreted; cross-spawn resolves git.exe on Windows.
-      const git = (a: string[]) => spawn.sync("git", a, { cwd: dest, stdio: "ignore" })
+      const git = (a: string[]) => spawnSync("git", a, { cwd: dest, stdio: "ignore" })
       const init = git(["init"])
       if (!init.error && init.status === 0) {
         const add = git(["add", "-A"])

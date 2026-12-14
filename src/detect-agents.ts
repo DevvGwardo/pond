@@ -6,7 +6,7 @@ import * as os from "node:os"
 // since the CVE-2024-27980 hardening, and plain `shell: true` would fragment
 // the free-form prompt on spaces. cross-spawn resolves the shim and quotes
 // each arg correctly on Windows while being a no-op passthrough on POSIX.
-import spawn from "cross-spawn"
+import { spawn } from "cross-spawn"
 
 export type AgentName = "hermes" | "claude" | "codex"
 

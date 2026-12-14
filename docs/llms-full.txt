@@ -926,7 +926,7 @@ pond host \
   --trust-proxy
 ```
 
-On Node 22 LTS and later, anonymous deploys boot inside Node's permission model — `--allow-fs-read` / `--allow-fs-write` scoped to the deploy dir. On Node 20 the sandbox is disabled and `pond host` warns about it. (0.2.6 fixed the Node-24 spelling regression here.)
+On Node 22 LTS and later, anonymous deploys boot inside Node's permission model — `--allow-fs-read` / `--allow-fs-write` scoped to the deploy dir. Every supported Node (22.13+) qualifies; on an older Node the sandbox is disabled and `pond host` warns about it. (0.2.6 fixed the Node-24 spelling regression here.)
 
 ---
 
