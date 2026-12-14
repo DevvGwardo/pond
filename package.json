@@ -48,7 +48,7 @@
     "better-sqlite3": "^12.11.1",
     "chokidar": "^6.0.0",
     "citty": "^0.2.2",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "esbuild": "^0.28.2",
     "hono": "^4.13.1",
     "jose": "^6.2.8",
